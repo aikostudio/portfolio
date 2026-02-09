@@ -1,0 +1,407 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f7;
+  color: #111;
+  line-height: 1.7;
+}
+
+/* HEADER */
+header {
+  background: #f9f9f7;
+  padding: 8px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+header nav {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-weight: 600;
+  padding: 0 15px;
+  border-radius: 12px;
+  transition: all 0.25s ease;
+}
+
+header .logo:hover {
+  background: #585858;
+  color: #fff;
+  text-decoration: none;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  margin: 0;
+}
+
+header li {
+  margin: 0;
+}
+
+header a {
+  font-size: 14px;
+  color: #111;
+  padding: 6px 12px;
+  border-radius: 12px;
+  transition: all 0.25s ease;
+}
+
+header a:hover {
+  background: #e0e0e0;
+  color: #111;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 24px;
+}
+
+/* CACHER LES LIGNES */
+hr {
+  display: none;
+}
+
+/* TITRES */
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 24px;
+}
+
+h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+h4 {
+  font-size: 20px;
+  letter-spacing: 1px;
+  margin: 40px 0 12px;
+}
+
+/* TEXTES */
+p {
+  font-size: 15px;
+  color: #333;
+}
+
+/* LIENS */
+a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+#landing {
+  text-align: center;
+  background-image: url('../images/heroo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  max-width: 1300px;
+  margin: 0 auto 60px auto;
+  padding: 180px 24px 120px 24px;
+  height: 570px;
+}
+
+#landing h1 {
+  max-width: 900px;
+  font-size: 45px;
+  color: #fff;
+  margin: 0 auto 24px auto;
+}
+
+#landing p {
+  color: #fff;
+  max-width: 650px;
+  margin: 0 auto 20px;
+}
+
+#landing a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.25s ease;
+  background: #761ce3;
+  color: #fff;
+}
+
+#landing a:hover {
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* PROJETS */
+/* PROJETS */
+#projets {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+}
+
+#projets h2 {
+  grid-column: 1 / -1;
+  font-size: 50px;
+  margin-top: -12px;
+  margin-bottom: -12px;
+}
+
+#projets article {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#projets article:hover {
+  transform: scale(1.015);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+#projets img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#projets h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  padding: 24px 32px 0 32px;
+}
+
+#projets p {
+  font-size: 13px;
+  color: #3100c4;
+  padding: 4px 12px;
+  margin: 0 -10px 8px 32px;
+  border-radius: 12px;
+  background-color: #f1efff;
+  display: inline-block;
+}
+
+#projets a:last-child {
+  display: block;
+  padding: 0 32px 24px 32px;
+  margin-top: 8px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+#projets p:last-of-type {
+  margin-bottom: 24px;
+}
+
+/* OFFRES */
+#offres {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+}
+
+#offres h2 {
+  grid-column: 1 / -1;
+  font-size: 50px;
+  margin-top: 32px;
+  margin-bottom: -12px;
+
+}
+
+#offres article {
+  padding: 40px;
+  border-radius: 12px;
+}
+
+#offres article:nth-child(2) {
+  background-color: #f7e0c8;
+  color: #111;
+}
+
+#offres article:nth-child(3) {
+  background-color: #d9d9ff;
+  color: #111;
+}
+
+#offres h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+#offres h4 {
+  font-size: 20px;
+  margin-top: 25px;
+  margin-bottom: 8px;
+}
+
+#offres p,
+#offres li {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#offres ul {
+  list-style: none;
+  margin-left: 0;
+}
+
+#offres li {
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+}
+
+#offres li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: #999;
+}
+
+/* CTA OFFRES */
+#offres a {
+  display: block;
+  width: fit-content;
+  margin: 32px auto 0 auto;
+  padding: 12px 24px;
+  border: 1px solid #111;
+  border-radius: 12px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.25s ease;
+  background: transparent;
+}
+
+#offres a:hover {
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* PAGE PROJET */
+.project-page {
+  max-width: 1000px;
+  margin: 120px auto;
+  padding: 0 24px;
+}
+
+.project-title {
+  font-size: 38px;
+  margin-bottom: 24px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.project-description {
+  max-width: 750px;
+  margin: 0 auto 60px;
+  font-size: 15px;
+  color: #333;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.project-image {
+  margin-bottom: 60px;
+}
+
+.project-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 14px;
+  color: #777;
+}
+
+/* CLASSES UTILITAIRES */
+.italic {
+  font-style: italic;
+}
+
+.bold {
+  font-family: 'Poppins', sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  header nav {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  header ul {
+    gap: 16px;
+  }
+
+  #projets,
+  #offres {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .project-title {
+    font-size: 36px;
+  }
+}
